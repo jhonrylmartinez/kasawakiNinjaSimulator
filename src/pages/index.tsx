@@ -1,9 +1,9 @@
-import Clock from "./components/Clock";
+import NinjaSimulator from "./components/NinjaSimulator";
 
 export default function Home() {
   return (
     <div>
-      <Clock />
+      <NinjaSimulator />
     </div>
   );
 }

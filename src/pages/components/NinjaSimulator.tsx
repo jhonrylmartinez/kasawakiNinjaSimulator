@@ -8,7 +8,7 @@ const BRAKE_POWER = 20;
 const gears = ["N", 1, 2, 3, 4, 5, 6] as const;
 type Gear = typeof gears[number];
 
-const RiderDashboard: React.FC = () => {
+const NinjaSimulator: React.FC = () => {
   const [started, setStarted] = useState(false);
   const [speed, setSpeed] = useState(0);
   const [throttle, setThrottle] = useState(false);
@@ -264,4 +264,4 @@ const RiderDashboard: React.FC = () => {
   );
 };
 
-export default RiderDashboard;
+export default NinjaSimulator;
